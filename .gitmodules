@@ -1,0 +1,3 @@
+[submodule "third_party/OpenParrot"]
+	path = third_party/OpenParrot
+	url = https://github.com/teknogods/OpenParrot.git
